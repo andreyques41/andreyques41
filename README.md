@@ -17,7 +17,7 @@ I take operations that run on spreadsheets, manual steps and scattered know-how 
 - **Operations:** portals for the team and the client, plus automated marketing, sales, client messaging, supply and monitoring.
 - **AI operations layer:** agents for each area (quoting, electrical design, finance, marketing, sales, client contact) run in parallel and share memory across the repository, the database and Drive; the team works with them from Slack.
 
-Next.js · FastAPI · Supabase/Postgres with RLS · Docker · Vercel · Railway · ~175k lines, every change test-gated.
+Next.js · FastAPI · Supabase/Postgres with RLS · Docker · Vercel · Railway · every change test-gated.
 
 **[Read the case study →](https://github.com/andreyques41/everna-platform)** · [everna.lat/en](https://everna.lat/en)
 
